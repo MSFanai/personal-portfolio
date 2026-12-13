@@ -1,0 +1,22 @@
+insert into public.entries (id, kind, title, subtitle, description, tags, link, secondary_link, image_path, file_path, featured, published, position) values
+('26230b5a-e381-5e16-92ff-59cd940a6095', 'profile', 'M.S. Dawngliana Fanai', 'Computer Engineering Graduate', 'Computer Engineering graduate building practical AI solutions with machine learning, generative AI and software engineering.', array['AI / ML','GenAI / LLMs','MLOps']::text[], 'https://github.com/MSFanai', 'https://www.linkedin.com/in/malsawma-fanai-4732b1353/', '', '', false, true, 0),
+('fe0b8a9b-591c-57be-98ff-81b03ded5830', 'project', 'ResumeFit AI', 'Career intelligence', 'AI-powered résumé analysis and job-description matching, with skill-gap insights and tailored recommendations.', array['NLP','AI','Web application']::text[], '', '', '', '', true, true, 1),
+('a39658c3-54c0-5e6f-a991-7471a92b3922', 'project', 'Disaster Inventory Prediction', 'Predictive analytics', 'Machine learning project focused on disaster relief inventory prediction and decision support.', array['Machine Learning','Prediction']::text[], '', '', '', '', true, true, 2),
+('a77c313d-08cf-559e-9a0a-421921ec23ca', 'project', 'YouTube Summarizer', 'Generative AI', 'Collaborative college project enhanced with transcript-grounded Q&A, video summarization and improved diagram filtering.', array['Streamlit','Whisper','GPT-4o-mini','RAG']::text[], '', '', '', '', true, true, 3),
+('325561b0-69a7-588c-9194-2a0e8a7e41a1', 'skill', 'Python', 'Programming', '', array[]::text[], '', '', '', '', false, true, 0),
+('94e9a26d-ac94-5f11-9c84-b3f9294cabf9', 'skill', 'C++', 'Programming', '', array[]::text[], '', '', '', '', false, true, 1),
+('c5f2b6bb-81e7-5c54-b218-c30eb9df9774', 'skill', 'Java', 'Programming', '', array[]::text[], '', '', '', '', false, true, 2),
+('15abd08f-197f-5961-a01d-f7991b281f1d', 'skill', 'TensorFlow', 'AI / ML', '', array[]::text[], '', '', '', '', false, true, 3),
+('670c8aa8-18d7-5fb2-b359-2c162150dfa0', 'skill', 'scikit-learn', 'AI / ML', '', array[]::text[], '', '', '', '', false, true, 4),
+('95040771-9f07-5a6e-b437-30602a558ce2', 'skill', 'OpenCV', 'Computer vision', '', array[]::text[], '', '', '', '', false, true, 5),
+('784f60a2-8e5f-5d09-a4c1-1205bb25c38d', 'skill', 'React', 'Web development', '', array[]::text[], '', '', '', '', false, true, 6),
+('f7ab0b1d-40dc-50a6-8a78-63e1606dbe9e', 'skill', 'Spring Boot', 'Web development', '', array[]::text[], '', '', '', '', false, true, 7),
+('a8d32a63-785c-517c-ae7e-d0293dd3d228', 'skill', 'Streamlit', 'Web development', '', array[]::text[], '', '', '', '', false, true, 8),
+('0c675309-7f19-5a31-9df5-2ef8b2d29067', 'skill', 'Git', 'Developer tools', '', array[]::text[], '', '', '', '', false, true, 9),
+('f0d8fc7d-d7d3-5e7f-ac5a-a8c1e20f8c34', 'education', 'B.Tech in Computer Engineering', 'Vishwakarma Institute of Technology (VIT), Pune', '2022–2026 · CGPA: 7.87 / 10', array[]::text[], '', '', '', '', false, true, 1),
+('d23522a1-d1d2-5af5-a862-ae5e5cdd31c9', 'research', 'AI-Driven Disaster Prediction: Integrating Earthquake and Flood Forecasting for Enhanced Resilience', 'ICT4SD 2025 · Springer · Lecture Notes in Networks and Systems', 'Co-authored conference paper on disaster forecasting and relief decision support. First online: 31 October 2025. Pages 170–181. Authors: Saraswati Patil, Mustafa Limdiyawala, M. S. Dawngliana Fanai, Meghaj Kharwadkar and Shivshankar Mahajan.', array['Research','Machine Learning']::text[], 'https://doi.org/10.1007/978-3-032-06674-9_18', '', '', '', false, true, 1),
+('8a087b2d-1c63-5f7b-98bf-eaa32ce32851', 'certification', 'IBM Full Stack Software Developer', 'Coursera', '', array[]::text[], '', '', '', '', false, true, 0),
+('a2c1fff1-500d-559d-8feb-b6fcdee6591f', 'certification', 'Prompt Engineering Skills for Developers', 'LinkedIn Learning', '', array[]::text[], '', '', '', '', false, true, 1),
+('7363a493-af4d-5062-ab54-c21505262a2d', 'certification', 'Building Generative AI Skills for Developers', 'LinkedIn Learning', '', array[]::text[], '', '', '', '', false, true, 2),
+('736b4e91-f197-51cb-8499-705bf43e5535', 'certification', 'Develop Your Skills with Large Language Models', 'LinkedIn Learning', '', array[]::text[], '', '', '', '', false, true, 3)
+on conflict (id) do nothing;
