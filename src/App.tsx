@@ -33,7 +33,7 @@ const navigation = [
     ['Experience', '/experience'],
     ['Research', '/research'],
     ['Education', '/education'],
-    ['Certificates', '/certifications'],
+    ['Certifications', '/certifications'],
     ['Achievements', '/achievements'],
     ['Contact', '/contact']
 ];
@@ -172,7 +172,7 @@ function Home({ entries, profile }: {
             {
                 projects.length > 0 && <section className="featured">
                     <div className="section-intro">
-                        <h2>Featured<br />Projects</h2>
+                        <h2>Featured{' '}<br />Projects</h2>
                         <i className="green-line" />
                         <p>Practical applications of AI/ML and software engineering.</p>
                         <Link className="btn neutral" to="/projects">View All Projects <ArrowRight size={16} />

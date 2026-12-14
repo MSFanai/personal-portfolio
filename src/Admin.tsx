@@ -446,7 +446,7 @@ export default function Admin({ onSaved }: { onSaved: () => Promise<void> }) {
                                 </div>
                             }
                             <label>
-                                {kind === 'profile' ? 'Résumé PDF' : 'Certificate / supporting PDF or image'}
+                                {kind === 'profile' ? 'Resume PDF' : 'Certificate / supporting PDF or image'}
                                 <input
                                     type="file"
                                     accept="application/pdf,image/png,image/jpeg,image/webp"
